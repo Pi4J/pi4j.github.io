@@ -17,6 +17,8 @@ applications, FXGL games, etc.
 This is a true open-source project, meaning it **can only evolve, grow and improve by the support of the community**. 
 Any idea, documentation improvement, bug fix... is greatly welcomed through the normal GitHub flow!
 
+Want a hands-on, step-by-step guide? Check out the book [Java Programming for Raspberry Pi: A Hands-On Guide to Electronics and IoT Projects (2026 edition)](https://webtechie.be/books/) by Pi4J team member Frank Delporte.
+
 ## Read More 
 
 {{% children depth="3" sort="date" order="desc" %}}
